@@ -80,7 +80,7 @@ Configure API key:
 export OPENAI_API_KEY=your-api-key
 ```
 
-Or set `llm.api_key` in a local config file. **Never commit credentials.**
+Or set `llm.api_key` in a local config file.
 
 ## Usage
 
