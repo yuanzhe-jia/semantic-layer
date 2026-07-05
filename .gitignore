@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.env
+*.env
+
+# Local secrets and credentials
+config/local.json
+*credentials*.json
+*service-account*.json
+
+# OS
+.DS_Store
+.idea/
+.vscode/
+
+# Data
+data/
+
+# Local tests
+tests/

@@ -1,0 +1,25 @@
+{
+  "industry": "e-commerce",
+  "industry_business_features": ["Search", "Checkout"],
+  "client_name": "your_client_name",
+  "client_id": "your_client_id",
+  "tracking_logs_path": "data/tracking_logs.json",
+  "output_path": "your_client_semantic_layer.json",
+  "max_business_feature_iters": 5,
+  "llm": {
+    "api_key": null,
+    "base_url": null,
+    "model": "gpt-4o",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "retrieval": {
+    "top_k_raw_logs": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "data_prep": {
+    "column_importance_threshold": 3.0
+  }
+}
